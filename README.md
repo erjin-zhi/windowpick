@@ -8,9 +8,21 @@
 
 长按一瞥，松开切换。在 Chrome、Safari、Finder 等应用打开多个窗口时，长按 Command 查看当前应用的窗口缩略图，按数字或方向键选择，松开即可切换到目标窗口。
 
-[下载 DMG 安装包](https://github.com/erjin-zhi/windowpick/releases/latest) · [详细使用说明](WindowPeek/README.md) · [反馈问题](https://github.com/erjin-zhi/windowpick/issues) · [English](#english)
+[快捷安装](#快捷安装) · [下载 DMG 安装包](https://github.com/erjin-zhi/windowpick/releases/latest) · [详细使用说明](WindowPeek/README.md) · [反馈问题](https://github.com/erjin-zhi/windowpick/issues) · [English](#english)
 
 **macOS 14+ · Apple Silicon · 原生 Swift / SwiftUI · 免费开源 · MIT License**
+
+## 快捷安装
+
+推荐使用 [Homebrew](https://github.com/erjin-zhi/homebrew-tap) 一键安装（发行包已通过 Developer ID 签名与 Apple 公证）：
+
+```bash
+brew tap erjin-zhi/tap
+brew trust erjin-zhi/tap # Homebrew 7+ 首次需要
+brew install --cask windowpick
+```
+
+也可以前往 [Releases 下载页](https://github.com/erjin-zhi/windowpick/releases/latest) 手动下载 DMG，将 **Window Peek** 拖入 **Applications**。安装后启动应用，按菜单栏设置提示授予辅助功能与录屏权限即可使用。
 
 ## 适合什么场景？
 
@@ -44,10 +56,11 @@
 
 项目名称为 **WindowPick（窗见）**，当前发行安装包中的应用仍显示为 **Window Peek**。
 
-1. 前往 [Releases 下载页](https://github.com/erjin-zhi/windowpick/releases/latest)，下载 `WindowPeek-<版本>-arm64-Installer.dmg`。同时提供 SHA-256 校验文件。
-2. 打开 DMG，将 **Window Peek** 拖入 **Applications**。已安装的用户先退出应用，再替换原位置的副本。
-3. 启动应用，从菜单栏打开设置，按照提示授予所需权限。
-4. 在同一个应用中打开两个或更多窗口，长按 Command 开始使用。
+- **Homebrew 一键安装**（推荐）：见上方[快捷安装](#快捷安装)。
+- **手动安装 DMG**：
+  1. 前往 [Releases 下载页](https://github.com/erjin-zhi/windowpick/releases/latest)，下载 `WindowPeek-<版本>-arm64-Installer.dmg`（同时提供 SHA-256 校验文件）。
+  2. 打开 DMG，将 **Window Peek** 拖入 **Applications**。已安装的用户先退出应用，再替换原位置的副本。
+- **首次启动**：启动应用，从菜单栏打开设置，按照提示授予所需权限；在同一个应用中打开两个或更多窗口，长按 Command 开始使用。
 
 需要 **macOS 14 或更新版本**。当前发行安装包面向 **Apple Silicon（M 系列芯片）**；暂不提供预编译 Intel 安装包。发行 DMG 使用 Developer ID 签名并经过 Apple 公证。
 
@@ -99,6 +112,14 @@ open "$HOME/Applications/Window Peek.app"
 - Sparkle in-app updates are available from version 0.3.0, with automatic checks and user-confirmed installation.
 
 Requires **macOS 14+**. Prebuilt DMG releases are for **Apple Silicon**. Accessibility permission is required for window switching; Screen Recording permission enables thumbnails. Protected or unavailable windows may show placeholders. WindowPick switches windows within the current app, rather than individual browser tabs.
+
+Install with Homebrew:
+
+```bash
+brew tap erjin-zhi/tap
+brew trust erjin-zhi/tap # Required on Homebrew 7+
+brew install --cask windowpick
+```
 
 [Download releases](https://github.com/erjin-zhi/windowpick/releases/latest) · [Report a bug](https://github.com/erjin-zhi/windowpick/issues) · [Source & usage guide](WindowPeek/README.md)
 
